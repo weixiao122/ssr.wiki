@@ -109,7 +109,8 @@ wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsoc
 
 3.运行搭建ss脚本代码
 
-chmod +x shadowsocksR.sh ./shadowsocksR.sh 2>&1 | tee shadowsocksR.log
+chmod +x shadowsocksR.sh 
+./shadowsocksR.sh 2>&1 | tee shadowsocksR.log
 #一般按照默认的就行了，端口也是随机分配的（点击enter键下一步下一步就行）
 
 4.安装最后会出现下面信息
