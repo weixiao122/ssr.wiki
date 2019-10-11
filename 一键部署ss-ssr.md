@@ -104,7 +104,7 @@ yum -y install wget
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190612095752628.png)
 
 2.安装依赖包
-yum -y install gcc* libsodium*
+yum -y install gcc* 
 
 3.下载一键搭建ssr脚本文件（直接复制这段代码运行即可）
 wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocksR.sh 
