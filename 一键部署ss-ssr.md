@@ -103,20 +103,23 @@ wget是linux的下载命令
 yum -y install wget
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190612095752628.png)
 
-2.下载一键搭建ssr脚本文件（直接复制这段代码运行即可）
+2.安装依赖包
+yum -y install gcc* libsodium*
+
+3.下载一键搭建ssr脚本文件（直接复制这段代码运行即可）
 wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocksR.sh 
 
 
-3.运行搭建ss脚本代码
+4.运行搭建ss脚本代码
 
 chmod +x shadowsocksR.sh 
 ./shadowsocksR.sh 2>&1 | tee shadowsocksR.log
 #一般按照默认的就行了，端口也是随机分配的（点击enter键下一步下一步就行）
 
-4.安装最后会出现下面信息
+5.安装最后会出现下面信息
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190612100139575.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM1NTQ1ODA4,size_16,color_FFFFFF,t_70)
 
-4.相关ss操作
+6.相关ss操作
 
 卸载方法： 使用 root 用户登录，运行命令：./shadowsocksR.sh uninstall
 
