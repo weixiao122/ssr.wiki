@@ -48,7 +48,7 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 推荐服务器**使用纽约或者Atlanta** ,洛杉矶和日本的最近被大规模封IP
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190612092944697.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM1NTQ1ODA4,size_16,color_FFFFFF,t_70)
 
-记得系统选择centos7
+注意：记得系统选择centos7
 
 选择套餐
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190612093300763.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM1NTQ1ODA4,size_16,color_FFFFFF,t_70)
