@@ -112,7 +112,8 @@ wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsoc
 
 4.运行搭建ss脚本代码
 
-chmod +x shadowsocksR.sh 
+chmod +x shadowsocksR.sh
+
 ./shadowsocksR.sh 2>&1 | tee shadowsocksR.log
 #一般按照默认的就行了，端口也是随机分配的（点击enter键下一步下一步就行）
 
@@ -128,12 +129,17 @@ chmod +x shadowsocksR.sh
 
 使用命令： 
 启动：/etc/init.d/shadowsocks start 
+
 停止：/etc/init.d/shadowsocks stop 
+
 重启：/etc/init.d/shadowsocks restart 
+
 状态：/etc/init.d/shadowsocks status
 
 配置文件路径：/etc/shadowsocks.json 
+
 日志文件路径：/var/log/shadowsocks.log 
+
 代码安装目录：/usr/local/shadowsocks
 
 
